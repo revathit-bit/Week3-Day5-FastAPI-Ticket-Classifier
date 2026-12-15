@@ -87,3 +87,19 @@ pytest -v
 - Single ticket prediction.
 - Batch ticket prediction.
 - Automated API testing.
+
+## Automated Testing
+
+Run the API test suite using:
+
+python -m pytest -v
+
+The test suite covers:
+- Health endpoint
+- Ticket prediction
+- Empty text validation
+- Missing text validation
+- Batch prediction
+- Empty batch validation
+
+All six tests passed during development.
